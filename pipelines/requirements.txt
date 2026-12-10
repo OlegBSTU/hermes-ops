@@ -1,0 +1,2 @@
+# Python package constraints for this workspace.
+# No extra packages are currently required: SQLite FTS5 is built into Python.
