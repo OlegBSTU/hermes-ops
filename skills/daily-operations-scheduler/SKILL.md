@@ -31,4 +31,4 @@ Summarize actual task completion, client-pipeline counts/conversion from recorde
 
 ## Delivery and safety
 
-Scheduled digests are routed to the configured Telegram home chat. Keep Discord enabled for manual use. Messages should be concise and actionable. Do not send outreach or change client status unless explicitly requested; task-file maintenance is limited to the rules above.
+Scheduled digests are routed to the configured Discord home channel. Messages should be concise and actionable. Do not send outreach or change client status unless explicitly requested; task-file maintenance is limited to the rules above.
