@@ -1,6 +1,6 @@
 # Today
 
-Date: 2026-12-10 (Europe/Moscow)
+Date: 2026-12-16 (Europe/Moscow)
 
 ## Priorities
 
