@@ -103,6 +103,71 @@ This is a baseline, not a complete lead census. Add rows after each pass; don't 
 
 **Coverage and next adjustment:** Measured items: UAE 9 open RFQs (2 plausible software implementation notices), Etimad 5 newest notices (0 plausible builds), LumenPath 5 live target-region vendor requests (5 plausible but all gates not cleared), Astana Hub 3 original tasks (3 plausible scope-wise but disqualified by “Only RK”); 22 unique current notices/pages reviewed across these counted families. JobKZ and Georgia source unique-item totals remain unmeasured. Next pass: rotate away from Astana Hub’s resident-only tasks; prioritize official Georgia/Armenia/Uzbekistan software notices and dated public CIS buyer-posted project requests where direct contracting and documented payment to a Russia-based team can be verified. For the UAE RFQs, continue only if the official portal RFP and eligibility/payment clauses become available. For LumenPath, do not proceed without independent confirmation that a disclosed prime/subcontractor route and the actual company/team qualifications are acceptable. No outreach or bids.
 
+## MENA + CIS scan — 24 Dec 2026
+
+**No outreach, proposals, bids, or applications were sent.** No candidate qualified or conditionally qualified in this bounded pass.
+
+### Funnel
+
+- **Plausible requests found and screened:** 6
+- **Shortlisted for further document review:** 2
+- **Qualified:** 0
+- **Conditional:** 0
+- **Discovery — tender eligibility/documents pending:** 2
+- **Discovery — buyer confirmation needed:** 0
+- **Discovery — CIS direct contracting/payment pending:** 0
+- **Not qualified on current evidence:** 4
+
+The four not-qualified items were excluded because public evidence did not establish the team fit or required scope—not because all four were confirmed barred. This small sample does not indicate absent market demand.
+
+### Discovery — tender eligibility/documents pending
+
+**UAE MoF RFQ 13460 — Bespoke Government Operations System**, Ministry of Health and Community Protection. [Official open-tenders list](https://mof.gov.ae/en/public-finance/government-procurement/current-business-opportunities/) · [supplier-portal record](https://procurement.gov.ae/page.aspx/en/bpm/process_manage_extranet/13460)
+The MoF list showed it open through **8 Jan 2027**; it describes bespoke government software implementation and services. Budget not public.
+
+- **Gates 1–6:** Pass / Unknown / Pass / Unknown / Unknown / Unknown.
+- Team eligibility, full scope, portal requirements, subcontracting and payout terms were not visible in the public record.
+- UAE federal rules permit foreign suppliers to register, but supplier acceptance is required to participate; the procurement bylaws also require subcontractors to be registered and accepted. That does **not** establish that the proposed team or an as-yet-unselected intermediary qualifies.
+- **Next evidence:** personally open RFQ 13460 in the official supplier portal and share the non-sensitive RFP, qualification, subcontracting and payment clauses.
+
+**UAE MoF RFQ 13529 — Maskan Mobile App and backend system**, Federal Tax Authority. [Official open-tenders list](https://mof.gov.ae/en/public-finance/government-procurement/current-business-opportunities/) · [supplier-portal record](https://procurement.gov.ae/page.aspx/en/bpm/process_manage_extranet/13529)
+The public listing showed open through **11 Jan 2027** and requests three years of support, maintenance and enhancements for an app, supplier portal, backend and integrations. Budget not public.
+
+- **Gates 1–6:** Pass / Unknown / Pass / Unknown / Unknown / Unknown.
+- Full requirements, small-team eligibility, portal rules, subcontractor acceptance and payout are gated behind the supplier portal.
+- **Next evidence:** personally open RFQ 13529 in that portal and share the same non-sensitive documents and clauses. No credentials or codes.
+
+### Not qualified on current evidence
+
+**UAE MoF RFQ 13520 — Enterprise Schools Operating System.** The current list showed it open through **22 Jan 2027**, but only the title and portal record were publicly available.
+- **Gates 1–6:** Pass / Unknown / Unknown / Unknown / Unknown / Unknown.
+- The public material does not establish concrete frontend/backend scope or team eligibility. Not promoted to discovery without that fit evidence.
+
+**Armenia — Customs AI/ML Electronic Management System, PSMP4-GO-RFP-21.1.** [Official World Bank notice](https://projects.worldbank.org/en/projects-operations/procurement-detail/OP00483345) · [official RFP PDF](https://gnumner.minfin.am/website/images/original/2b3e1680.pdf)
+Published **24 Nov 2026**, proposals due **12 Jan 2027, 15:00 local time**; public RFP, hand-delivered sealed proposals, **€14,000** proposal security. No contract budget stated.
+
+- **Gates 1–6:** Pass / Pass / Fail / Pass / Unknown / Unknown.
+- It invites eligible proposers and allows declared subcontractors, subject to eligibility and approval. But the RFP calls for a multidisciplinary customs AI system and lists seven specialist roles, including multiple data-science/ML, systems administration and business-analysis positions. That does not fit the offered two-person frontend/backend team as presented.
+- Direct route remains the CIS route to assess; no intermediary is presumed. Armenia/Russia-linked banking, KYC and actual payout remain unverified.
+
+**FAO RFP 2026-58 — Kazakhstan digital monitoring platform and AI detection tools.** [Original UNGM notice](https://www.ungm.org/Public/Notice/323734)
+Published **25 Nov 2026**, deadline **6 Jan 2027, 13:00 GMT+1**; buyer budget absent. Scope concerns locust monitoring and AI tools using UAV data.
+
+- **Gates 1–6:** Pass / Pass / Unknown / Unknown / Unknown / Unknown.
+- The public notice invites qualified companies, but FAO says participation is based on registered, pre-selected vendors. UNGM registration, detailed bidder instructions, domain/technical fit, Russia-related eligibility and documented payout were not established. Not a qualified lead; no intermediary route inferred.
+
+**LumenPath Qatar LP-009 — Water Distribution, Coupon Booklet & Subscription Management Platform.** [Original request](https://lumen-path.com/opportunities/water-distribution-subscription-management-platform-rfp) · [opportunities index](https://lumen-path.com/opportunities)
+The page showed open for proposals through **31 Dec 2026**; budget is **open for vendor quotation**, not a buyer-stated amount. The request asks for a very broad web, mobile, backend, BI and predictive-analytics system.
+
+- **Gates 1–6:** Pass / Unknown / Unknown / Pass / Unknown / Unknown.
+- It invites software companies and technology partners, but requires relevant enterprise/distribution experience, published mobile apps, specialized capabilities and a legally registered commercial entity. The team’s qualifications for those requirements and the disclosed prime/subcontractor route are not established. This was not promoted to discovery.
+
+### Measured coverage and next queue
+
+- **MENA:** UAE MoF official list — 9 open entries visible; 3 software-related notices screened (13460, 13520, 13529). LumenPath LP-009 original request opened. The two UAE portal-detail pages were accessible only to logged-in suppliers.
+- **CIS:** Armenia’s official procurement system and World Bank notice opened; FAO’s original UNGM notice and official vendor rules reviewed. No additional current, verified team-fit CIS buyer request was identified in the sources checked.
+- **Next adjustment:** prioritize dated CIS public project requests with explicit small-team scope and direct payment terms, and check official Georgia/Uzbekistan software notices. For UAE leads, continue only if the official RFQs and supplier/subcontractor/payment clauses can be reviewed. No outreach or procurement clarification was sent.
+
 ## Message to ask a buyer (draft only; personalize; do not send automatically)
 
 **English**
