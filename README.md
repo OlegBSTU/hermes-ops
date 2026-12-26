@@ -13,3 +13,5 @@ See each folder README and the active Hermes cron list for operating details. Ke
 ## Client research
 
 The MENA/CIS scan screens plausible requests for current status, explicit paid contractor/vendor invitation, scope fit, source/response-route permission, geographic and contracting eligibility, and sanctions/KYC/payment support. A login-gated notice, attachment, or policy remains **unknown** until reviewed; it is not counted as eligible. If needed, log into the source yourself and share the relevant non-sensitive document or terms with Hermes in the Discord chat. Do not send passwords or verification codes. Qualified, conditional, discovery, and disqualified requests are reported separately, with blockers and unmeasured counts called out.
+
+shapshot 26/12/2026
