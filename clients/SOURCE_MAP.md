@@ -26,6 +26,22 @@ A qualified request passes every hard gate. A conditional request may have only 
 
 Report the measured funnel, exact blockers, source/date/status, scope, team-openness evidence, budget context, response route, and next source queue. Do not present zero qualified in a small sample as evidence of absent demand. Do not send messages or applications.
 
+## Daily discovery
+
+Use the last 28 days for new TED and Hacker News searches, not as an expiry rule for open notices. Take up to 10 entries per source, one page each, with a 15-second timeout per request. Use only public endpoints, no credentials. If blocked, try the public listing once or report the gap. Never count an error as zero demand.
+
+- TED: POST a read-only JSON search to `https://api.ted.europa.eu/v3/notices/search` with `Content-Type: application/json`. Replace YYYYMMDD with the cutoff date before sending:
+
+```json
+{"query":"publication-date >= YYYYMMDD AND classification-cpv IN (72413000 72420000 72212220 72212224 72212517 72421000) AND form-type = competition SORT BY publication-date DESC","scope":"ACTIVE","fields":["publication-number","publication-date","notice-title"],"page":1,"limit":10}
+```
+
+  Open `https://ted.europa.eu/en/notice/-/detail/{publication-number}` for promising `notices`. Check the latest amendment, lots, team requirements and submission instructions.
+- Hacker News: GET `https://hn.algolia.com/api/v1/search_by_date?query=integration%20partner&hitsPerPage=10&numericFilters=created_at_i%3E{cutoff}` using UTC Unix seconds. Rotate the query with `automation%20agency` or `development%20team` on later passes. Open `https://news.ycombinator.com/item?id={objectID}` for buyer-written `hits`; reject self-promotion and staffing posts.
+- WordPress Jobs: GET `https://jobs.wordpress.net/feed/` and follow promising RSS item links for paid website builds, plugins and integrations. Exclude employment and individual-only roles. Verify vendor eligibility on the original.
+
+Prioritize a concrete paid deliverable over keyword matches. Deduplicate across feeds and the pass log. For each shortlisted request record dated evidence, including the document section for each gate, the deadline and any amendments, capacity constraints, and the specific next check. A verified hard failure overrides unknowns. Conditional requires five passes and only one unresolved written contracting-policy question; other incomplete checks stay in Discovery.
+
 ## Pass log
 
 The active research files contain no carry-forward candidate records. Previously recorded candidates require fresh screening under the location-neutral protocol before they can be reconsidered. Add future pass notes here only in location-neutral form and omit location-bearing details and links.

@@ -12,4 +12,6 @@ See each folder and the active Hermes cron list for operating details. Keep cred
 
 ## Client research
 
+The [daily discovery pass](clients/SOURCE_MAP.md#daily-discovery) checks TED, Hacker News and WordPress Jobs RSS. Feed matches are not leads: verify the original buyer request and document the six checks before qualifying it.
+
 The scan does not target, filter, rank, or report prospects by location. It screens plausible public requests for current status, explicit paid contractor/vendor invitation, scope fit, source/response-route permission, contractual participation eligibility, sanctions/KYC, and documented payment support. If an official rule depends on geographic facts, mark that check unknown unless verified; do not guess or disclose location. Login-gated notices and rules remain unknown until reviewed. Qualified, conditional, discovery, and not-qualified requests are reported separately, with blockers and unmeasured counts called out. Do not contact or message prospects.
